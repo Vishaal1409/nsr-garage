@@ -1,8 +1,10 @@
 # 🚗 NSR Garage
 
-NSR Garage is a personal vehicle management application built to help users organize and track all important information related to their vehicles in one place.
+NSR Garage is a personal vehicle management application designed to help vehicle owners organize and track all essential information related to their vehicles in one place.
 
-Designed as a digital garage, the application allows users to manage vehicle documents, service history, fuel expenses, reminders, maintenance notes, and analytics through a simple and mobile-friendly interface.
+The idea for NSR Garage originated from a real-world challenge faced by my father while managing vehicle documents, service records, fuel expenses and maintenance schedules across multiple vehicles. Inspired by this everyday problem, I developed a digital garage solution that simplifies vehicle ownership through a centralized, user-friendly platform.
+
+The application enables users to securely manage vehicle documents, track service history, monitor fuel expenses, set reminders, maintain maintenance notes, and gain insights through analytics—all within a simple, mobile-friendly interface.
 
 ---
 

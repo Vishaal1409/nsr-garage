@@ -106,31 +106,6 @@ Chronological history of:
 
 ---
 
-## 📷 Screenshots
-
-### Login
-![Login](assets/screenshots/final/login.png)
-
-### Dashboard
-![Dashboard](assets/screenshots/final/dashboard.png)
-
-### Vehicles
-![Vehicles](assets/screenshots/final/vehicles.png)
-
-### Vehicle Details
-![Vehicle Details](assets/screenshots/final/vehicle_details.png)
-
-### Timeline
-![Timeline](assets/screenshots/final/timeline.png)
-
-### Reminders
-![Reminders](assets/screenshots/final/reminders.png)
-
-### Document Upload
-![Documents](assets/screenshots/final/doc_upload.png)
-
----
-
 ## 🚀 Getting Started
 
 ### Clone Repository
